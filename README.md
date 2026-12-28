@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# symbolic
+# symbolic <a href="https://pkg.mitchelloharawild.com/symbolic/"><img src="man/figures/logo.svg" align="right" height="139" alt="symbolic website" /></a>
 
 <!-- badges: start -->
 

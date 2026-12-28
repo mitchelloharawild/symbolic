@@ -13,7 +13,7 @@ Description: Symbolic differentiation, integration and equation solving for R
     further. Symbolic algebra is performed by the 'Maxima' computer algebra
     system via the 'maxima' package.
 License: MIT + file LICENSE
-URL: https://github.com/mitchelloharawild/symbolic
+URL: https://pkg.mitchelloharawild.com/symbolic/, https://github.com/mitchelloharawild/symbolic
 BugReports: https://github.com/mitchelloharawild/symbolic/issues
 Depends:
     R (>= 4.1.0)

@@ -1,0 +1,21 @@
+url: https://pkg.mitchelloharawild.com/symbolic/
+template:
+  bootstrap: 5
+  opengraph:
+    image:
+      src: social-card.png
+      alt: "The symbolic hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
+
+reference:
+  - title: Creating symbolic functions
+    contents:
+      - as_symbolic
+  - title: Working with symbolic functions
+    contents:
+      - derivative
+      - integral
+      - solve.symbolic
+      - deriv.symbolic

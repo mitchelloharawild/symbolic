@@ -4,3 +4,6 @@
 ^README\.Rmd$
 ^cran-comments\.md$
 ^hex$
+^docs$
+^pkgdown$
+^_pkgdown\.yml$
